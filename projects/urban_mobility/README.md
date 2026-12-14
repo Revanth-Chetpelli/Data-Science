@@ -45,7 +45,7 @@ The weekly baseline had the lowest error on this holdout. The dashboard lets you
 - `notebooks/`: audit, preparation, baseline, model, output analysis, and API use.
 - `src/`: data preparation, baseline generation, model training, API, and dashboard.
 - `reports/`: test predictions and compact model comparison metrics.
-- `urban github/`: saved dashboard screenshots.
+- `screenshots/`: saved dashboard screenshots.
 - `data/raw/` and `data/processed/`: local data files, excluded from GitHub.
 
 This is the refreshed Urban Mobility project in the repository: [Urban Mobility project files](https://github.com/Revanth-Chetpelli/Revanth/tree/main/projects/urban_mobility).

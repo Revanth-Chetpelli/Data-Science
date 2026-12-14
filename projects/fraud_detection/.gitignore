@@ -8,9 +8,7 @@ Thumbs.db
 
 # Keep downloaded source data out of GitHub
 /data/raw/*
-!/data/raw/.gitkeep
 
 # Keep local generated datasets and model binaries out of GitHub
 /data/processed/*
-!/data/processed/.gitkeep
 /models/

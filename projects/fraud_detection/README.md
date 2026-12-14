@@ -22,20 +22,18 @@ The interactive API page is shown in [the API guide](docs/api_guide.md).
 
 ```text
 fraud_detection/
-├── docs/                 # Project explanation and API guide
-├── models/               # Locally saved model; not uploaded to GitHub
-├── notebooks/            # Four project notebooks, in run order
-├── reports/              # Small model summary used by the dashboard
-├── screenshots/          # Project screenshots
-├── src/                  # Small shared project package
-├── tests/                # Test folder
-├── app/                  # FastAPI prediction service and Streamlit dashboard
-├── data/
-│   ├── raw/              # Local PaySim CSV; not uploaded to GitHub
-│   └── processed/        # Generated features; not uploaded to GitHub
+├── app/                  # FastAPI service and Streamlit dashboard
+├── docs/                 # Project walkthrough and API guide
+├── notebooks/            # Four notebooks, in run order
+├── reports/              # Metrics and graph images
+├── screenshots/          # Dashboard and API screenshots
+├── .vscode/              # VS Code Python and notebook settings
+├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
+
+The downloaded PaySim data, generated working data, virtual environment, and model binary stay local and are not included in this repository. The dashboard's small `reports/model_metrics.json` file is kept because the app reads it to display model scores.
 
 ## Recreate the project in VS Code
 
