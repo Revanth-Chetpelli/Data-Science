@@ -1,6 +1,6 @@
 # Fraud detection with transaction history
 
-This project uses the PaySim transaction dataset to identify transactions that may deserve fraud review. It is built in Python with a small set of notebooks, one FastAPI service, and one Streamlit dashboard.
+This project uses the PaySim transaction dataset to identify transactions that may deserve fraud review. The local version includes notebooks, a FastAPI service, and a Streamlit dashboard. The GitHub copy keeps the notebooks and review materials.
 
 ## Project results
 
@@ -16,24 +16,21 @@ Dashboard preview:
 
 ![Fraud detection dashboard](screenshots/fraud_dashboard.png)
 
-The interactive API page is shown in [the API guide](docs/api_guide.md).
-
 ## Folder guide
 
 ```text
 fraud_detection/
-├── app/                  # FastAPI service and Streamlit dashboard
-├── docs/                 # Project walkthrough and API guide
 ├── notebooks/            # Four notebooks, in run order
 ├── reports/              # Metrics and graph images
 ├── screenshots/          # Dashboard and API screenshots
-├── .vscode/              # VS Code Python and notebook settings
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
 
-The downloaded PaySim data, generated working data, virtual environment, and model binary stay local and are not included in this repository. The dashboard's small `reports/model_metrics.json` file is kept because the app reads it to display model scores.
+The GitHub copy contains the analysis notebooks, saved results, and screenshots. The VS Code settings, API/dashboard source, and project guides remain in the local project and are not included here.
+
+The downloaded PaySim data, generated working data, virtual environment, and model binary stay local and are not included in this repository. The small `reports/model_metrics.json` file is kept because the local dashboard reads it to display model scores.
 
 ## Recreate the project in VS Code
 
@@ -46,22 +43,8 @@ The downloaded PaySim data, generated working data, virtual environment, and mod
    python -m pip install -r requirements.txt
    ```
 
-3. Open and run notebooks `01` through `04` in order. In notebook 04, run the final evaluation cell and **“10. Save the model and dashboard results.”** This creates the local model and the small dashboard summary file.
-4. In a VS Code terminal opened at this project folder, start the API:
-
-   ```powershell
-   uvicorn app.api:app --port 8001
-   ```
-
-5. In a second terminal, start the dashboard:
-
-   ```powershell
-   streamlit run app/dashboard.py --server.port 8503
-   ```
-
-6. Open the dashboard at `http://localhost:8503`. The API's interactive page is at `http://127.0.0.1:8001/docs`.
-
-The dashboard compares fraud counts by transaction type and displays test scores for both XGBoost versions. Its transaction form sends the entered values to the API and shows a model score against the selected review threshold.
+3. Open and run notebooks `01` through `04` in order. In notebook 04, run the final evaluation cell and **“10. Save the model and dashboard results.”** This creates the local model and the small results file used by the local dashboard.
+4. The API and dashboard run from the local project version. Their source files are intentionally not included in this GitHub copy.
 
 ## Notebook order
 
@@ -74,10 +57,10 @@ The dashboard compares fraud counts by transaction type and displays test scores
 
 - PaySim is synthetic data, so this result does not establish real-world fraud performance.
 - The data uses simulated steps rather than real transaction timestamps.
-- The API returns a review score. It does not make a final fraud decision.
+- The local API returns a review score. It does not make a final fraud decision.
 - Raw data, generated features, the virtual environment, and the model binary are excluded from GitHub. Recreate them by following the steps above.
 
-See [the project walkthrough](docs/project_walkthrough.md) and [the API guide](docs/api_guide.md) for a plain-language explanation.
+The project walkthrough and API guide remain available in the local project version.
 
 The [existing Fraud Graph GitHub page](https://github.com/Revanth-Chetpelli/Revanth/tree/main/fraud-graph) is the previously published version. This refreshed `fraud_detection` package is the current project version in this repository.
 

@@ -12,14 +12,14 @@ Uses January 2024 New York City yellow taxi data to forecast hourly pickups by z
 
 ### Fraud Detection with Transaction History
 
-Uses the synthetic PaySim dataset to compare Logistic Regression, Random Forest, and XGBoost with chronological evaluation. Tabular XGBoost reached 0.9901 average precision on the held-out test set; adding account-history features did not improve that score. The project includes a FastAPI scoring service and Streamlit dashboard.
+Uses the synthetic PaySim dataset to compare Logistic Regression, Random Forest, and XGBoost with chronological evaluation. Tabular XGBoost reached 0.9901 average precision on the held-out test set; adding account-history features did not improve that score. The local project also includes a FastAPI scoring service and Streamlit dashboard; their source files are kept locally and are not included in the GitHub project folder.
 
 [Open the Fraud Detection project](projects/fraud_detection/README.md)
 
 ## Repository layout
 
 - `projects/urban_mobility/` — notebooks, Python source, forecast results, metrics, and dashboard screenshots.
-- `projects/fraud_detection/` — notebooks, Python source, model metrics, API guide, and screenshots.
+- `projects/fraud_detection/` — notebooks, saved metrics, graph figures, and screenshots. The API/dashboard code and guides remain in the local project copy.
 - `projects/notebooks/` — earlier standalone analysis notebooks retained from this repository.
 
-Each project README explains how to set up and run that project. Downloaded raw data, generated working data, local virtual environments, and model binaries are excluded from the repository; follow each README to recreate required local files.
+Each project README explains the files included in its GitHub folder and the local setup steps. Downloaded raw data, generated working data, local virtual environments, and model binaries are excluded from the repository; follow each README to recreate required local files.
