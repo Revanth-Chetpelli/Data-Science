@@ -81,4 +81,11 @@ The dashboard compares fraud counts by transaction type and displays test scores
 
 See [the project walkthrough](docs/project_walkthrough.md) and [the API guide](docs/api_guide.md) for a plain-language explanation.
 
-The [existing Fraud Graph GitHub page](https://github.com/Revanth-Chetpelli/Revanth/tree/main/fraud-graph) is the previously published version. This refreshed `fraud_detection` package is included in the companion submission ZIP and has not yet been pushed.
+The [existing Fraud Graph GitHub page](https://github.com/Revanth-Chetpelli/Revanth/tree/main/fraud-graph) is the previously published version. This refreshed `fraud_detection` package is the current project version in this repository.
+
+
+## Account transaction graph
+
+The notebook includes a small directed graph of sender-to-receiver transactions and a close-up of one fraud-involved account. Blue edges are labeled not fraud; red edges are labeled fraud in the dataset. These colors show dataset labels, not model predictions.
+
+![Transaction neighborhood graph](reports/figures/account_neighborhood.png)
