@@ -20,6 +20,6 @@ Uses the synthetic PaySim dataset to compare Logistic Regression, Random Forest,
 
 - `projects/urban_mobility/` — notebooks, Python source, forecast results, metrics, and dashboard screenshots.
 - `projects/fraud_detection/` — notebooks, saved metrics, graph figures, and screenshots. The API/dashboard code and guides remain in the local project copy.
-- `projects/notebooks/` — earlier standalone analysis notebooks retained from this repository.
+- The earlier notebooks from `projects/notebooks/` are now organized in the [Data Analytics Portfolio](https://github.com/Revanth-Chetpelli/data-analytics-portfolio). The duplicate Sonar classification notebook is listed once there.
 
 Each project README explains the files included in its GitHub folder and the local setup steps. Downloaded raw data, generated working data, local virtual environments, and model binaries are excluded from the repository; follow each README to recreate required local files.
